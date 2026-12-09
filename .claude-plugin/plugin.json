@@ -10,5 +10,15 @@
   "homepage": "https://thechargebackdesk.com",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://thechargebackdesk.com/privacy"
+  "privacyPolicyUrl": "https://thechargebackdesk.com/privacy",
+  "keywords": [
+    "chargebacks",
+    "disputes",
+    "stripe",
+    "payments"
+  ],
+  "repository": "https://github.com/dheerajitbhu/chargebackdesk-plugin",
+  "documentationUrl": "https://thechargebackdesk.com/assistants",
+  "supportUrl": "https://app.thechargebackdesk.com/support",
+  "termsOfServiceUrl": "https://thechargebackdesk.com/terms"
 }
