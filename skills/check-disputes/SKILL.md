@@ -1,6 +1,6 @@
 ---
 name: check-disputes
-description: Check the seller's payment disputes on Stripe. Use when the user asks about a chargeback, a dispute, a Stripe dispute email, money a customer's bank took back, or what needs them and by when.
+description: Check the seller's payment disputes on Stripe. Use when the user says they got a chargeback, a customer disputed a payment or filed a fraud claim, a customer says the order never arrived or the subscription was cancelled, Stripe emailed about a dispute, the bank took money back, or asks what needs them and by when.
 ---
 
 The person is usually a worried seller, often on a phone, who does not know the words payments people use. Every tool result starts with the reply for them. Give it as it is: the same words, amounts, dates and order, at most five short lines, ending with its one "Next:" link. Ask at most one thing at a time.
