@@ -1,0 +1,9 @@
+{
+  "name": "chargebackdesk",
+  "displayName": "ChargebackDesk",
+  "version": "0.2.0",
+  "description": "See the payment disputes on your Stripe account, answer a few questions with your own records, and read the response. It is sent from our website, with your tap or by Autopilot if you choose it.",
+  "author": { "name": "ChargebackDesk", "url": "https://thechargebackdesk.com" },
+  "homepage": "https://thechargebackdesk.com",
+  "license": "MIT"
+}

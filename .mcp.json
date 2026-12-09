@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chargebackdesk": {
+      "type": "http",
+      "url": "https://app.thechargebackdesk.com/mcp"
+    }
+  }
+}
