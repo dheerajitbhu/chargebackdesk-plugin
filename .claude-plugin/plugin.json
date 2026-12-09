@@ -9,7 +9,6 @@
   },
   "homepage": "https://thechargebackdesk.com",
   "license": "MIT",
-  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://thechargebackdesk.com/privacy",
   "keywords": [
     "chargebacks",
