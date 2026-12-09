@@ -1,7 +1,7 @@
 {
   "name": "chargebackdesk",
   "displayName": "ChargebackDesk",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "See the payment disputes on your Stripe account, answer a few questions with your own records, and read the response. It is sent from our website, with your tap or by Autopilot if you choose it.",
   "author": {
     "name": "ChargebackDesk",
@@ -17,8 +17,5 @@
     "stripe",
     "payments"
   ],
-  "repository": "https://github.com/dheerajitbhu/chargebackdesk-plugin",
-  "documentationUrl": "https://thechargebackdesk.com/assistants",
-  "supportUrl": "https://app.thechargebackdesk.com/support",
-  "termsOfServiceUrl": "https://thechargebackdesk.com/terms"
+  "repository": "https://github.com/dheerajitbhu/chargebackdesk-plugin"
 }

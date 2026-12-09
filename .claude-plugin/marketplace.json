@@ -1,12 +1,15 @@
 {
   "name": "chargebackdesk",
-  "owner": { "name": "ChargebackDesk", "url": "https://thechargebackdesk.com" },
+  "owner": {
+    "name": "ChargebackDesk",
+    "url": "https://thechargebackdesk.com"
+  },
   "plugins": [
     {
       "name": "chargebackdesk",
       "source": "./",
       "description": "See the payment disputes on your Stripe account, answer a few questions with your own records, and read the response. It is sent from our website, with your tap or by Autopilot if you choose it.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "productivity"
     }
   ]
