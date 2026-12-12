@@ -9,7 +9,7 @@
       "name": "chargebackdesk",
       "source": "./",
       "description": "Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records and review the response. It is sent from our website, by your tap or Autopilot.",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "category": "productivity"
     }
   ]
