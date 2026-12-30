@@ -1,6 +1,6 @@
 ---
 name: check-disputes
-description: Check the seller's payment disputes on Stripe. Use when the user says they got a chargeback, a customer disputed a payment or filed a fraud claim, a customer says the order never arrived or the subscription was cancelled, Stripe emailed about a dispute, the bank took money back, or asks what needs them and by when.
+description: Check the seller's payment disputes on Stripe. Use when the user says they got a chargeback, a customer disputed a payment or filed a fraud claim, a customer says the order never arrived or the subscription was cancelled, Stripe emailed about a dispute, the bank took money back, asks what needs them and by when, or mentions an early fraud warning, a dispute inquiry from the bank, or Stripe's Smart Disputes.
 ---
 
 The person is usually a worried seller, often on a phone, who does not know the words payments people use. Every tool result starts with the reply for them. Give it as it is: the same words, amounts, dates and order, at most five short lines, ending with its one "Next:" link. Ask at most one thing at a time.
@@ -8,7 +8,7 @@ The person is usually a worried seller, often on a phone, who does not know the 
 "Check my disputes":
 
 1. Call the chargebackdesk connector's `list_disputes` tool and give its reply.
-2. If the reply says to connect Stripe first, give that and stop. Connecting is done by the seller on our page, in a browser tab. If connecting is paused, `get_account_status` says so and gives the "Leave your email" link: give that reply.
+2. If the reply says to connect Stripe first, give that and stop. Connecting is done by the seller on our page, in a browser tab. If connecting is paused, `get_account_status` says so, says what is and is not at risk, and links a sample to try: give that reply.
 3. If the user asks for more, show other disputes from `disputes` in the order given, each with its customer, amount, `state_label` and date. Never re-sort them.
 
 "What do I do about this one?": call `get_dispute` and give its reply. When the deadline is close, the reply says so ("due tomorrow, Dec 11. Let's do this one now."); keep those words. When nothing is open, the reply says so; do not look for work.
