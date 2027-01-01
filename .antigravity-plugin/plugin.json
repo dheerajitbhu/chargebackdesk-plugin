@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "chargebackdesk",
   "displayName": "ChargebackDesk",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records and review the response. It is sent from our website, by your tap or Autopilot.",
   "logo": "assets/icon-512.png",
   "suggestedPrompts": [

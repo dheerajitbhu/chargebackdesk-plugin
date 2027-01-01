@@ -30,12 +30,42 @@ The connector reads disputes, the disputed charge and its customer from your Str
 
 ## Requirements
 
-A ChargebackDesk account and a Stripe account. Skills need a Claude plan that supports plugins; the connector alone works wherever custom connectors do.
+A ChargebackDesk account and a Stripe account. Skills need a Claude plan that supports them; the connector alone works wherever custom connectors do.
+
+## Setup by client
+
+### Grok (Custom MCP)
+
+Open `https://grok.com/connectors`, select **New Connector**, choose **Custom**, enter `https://app.thechargebackdesk.com/mcp`, and complete OAuth sign-in.
+
+### Grok Build / Cursor
+
+One-click install link:
+
+`cursor://anysphere.cursor-deeplink/mcp/install?name=chargebackdesk&config=eyJ1cmwiOiJodHRwczovL2FwcC50aGVjaGFyZ2ViYWNrZGVzay5jb20vbWNwIn0%3D`
+
+Or add to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
+
+```json
+{
+  "mcpServers": {
+    "chargebackdesk": {
+      "url": "https://app.thechargebackdesk.com/mcp"
+    }
+  }
+}
+```
+
+### GitHub Copilot CLI
+
+```bash
+copilot plugin install dheerajitbhu/chargebackdesk-plugin
+```
 
 ## Support
 
 https://app.thechargebackdesk.com/support
 
-## Install
+## For maintainers
 
-In Claude: Customize > Plugins > Add marketplace, then enter `dheerajitbhu/chargebackdesk-plugin`. Or add the connector alone by URL: `https://app.thechargebackdesk.com/mcp`.
+One folder serves multiple assistants. Claude reads `.claude-plugin/plugin.json` and `.mcp.json`; ChatGPT reads the root `plugin.json` and `mcp.json`; Grok Build / Cursor reads `.cursor-plugin/plugin.json`; Grok Build TUI reads `.grok-plugin/plugin.json`. All share the same `skills/` and the same server. `app/test/plugin-package.test.ts` keeps the skills in step with the server's tools.

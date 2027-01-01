@@ -1,0 +1,23 @@
+{
+  "name": "chargebackdesk",
+  "displayName": "ChargebackDesk",
+  "version": "0.2.5",
+  "description": "Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records and review the response. It is sent from our website, by your tap or Autopilot.",
+  "author": {
+    "name": "Chargeback Desk LLC",
+    "email": "hello@thechargebackdesk.com",
+    "url": "https://thechargebackdesk.com"
+  },
+  "homepage": "https://thechargebackdesk.com",
+  "repository": "https://github.com/dheerajitbhu/chargebackdesk-plugin",
+  "license": "MIT",
+  "logo": "assets/logo-plate-512.png",
+  "keywords": [
+    "chargebackdesk",
+    "stripe-disputes",
+    "chargebacks",
+    "disputes",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}
